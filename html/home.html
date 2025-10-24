@@ -1,0 +1,868 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="../css/styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet" />
+    <link rel="apple-touch-icon" sizes="180x180" href="../favicon_io/apple-touch-icon.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="../favicon_io/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="../favicon_io/favicon-16x16.png" />
+    <link rel="manifest" href="../favicon_io/" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <title>Credpay</title>
+</head>
+<style>
+    .container {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 40px 20px;
+    }
+
+    .hero-section {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 60px;
+    }
+
+    .hero-section .content {
+        flex: 1;
+        max-width: 600px;
+    }
+
+    .hero-section .heading {
+        font-size: 4rem;
+        line-height: 1.1;
+        margin-bottom: 1.5rem;
+        color: #000;
+    }
+
+    .hero-section .heading span {
+        color: #0078ff;
+    }
+
+    .hero-section .subheading {
+        font-size: 1.25rem;
+        line-height: 1.5;
+        color: #646464;
+        margin-bottom: 2rem;
+    }
+
+    .hero-section .cta-button {
+        display: inline-block;
+        background-color: #0078ff;
+        color: white;
+        padding: 1rem 2rem;
+        border-radius: 8px;
+        text-decoration: none;
+        font-weight: 600;
+        margin-bottom: 3rem;
+        transition: background-color 0.2s;
+    }
+
+    .hero-section .cta-button:hover {
+        background-color: #0066dd;
+    }
+
+    .hero-section .payment-logos {
+        display: flex;
+        align-items: center;
+        gap: 2rem;
+    }
+
+    .hero-section .payment-logos img {
+        height: 40px;
+        object-fit: contain;
+    }
+
+    .hero-section .mockup {
+        flex: 1;
+        max-width: 400px;
+        position: relative;
+    }
+
+    .hero-section .mockup img {
+        width: 100%;
+        height: auto;
+    }
+
+    @media (max-width: 768px) {
+        .hero-section {
+            flex-direction: column;
+        }
+
+        .hero-section .heading {
+            font-size: 3rem;
+        }
+
+        .hero-section .content {
+            text-align: center;
+        }
+
+        .hero-section .mockup {
+            order: -1;
+            width: 100%;
+            max-width: 300px;
+            margin: 0 auto;
+        }
+
+        .trusted-logos {
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+    }
+
+    .trusted-section {
+        text-align: center;
+        padding: 64px 0;
+    }
+
+    .trusted-section h2 {
+        font-size: 48px;
+        margin-bottom: 60px;
+    }
+
+    .trusted-logos {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 40px;
+        max-width: 1000px;
+        margin: 0 auto;
+    }
+
+    .trusted-logos img {
+        height: 32px;
+        object-fit: contain;
+    }
+
+    .features-section h2 {
+        text-align: center;
+        font-size: 2rem;
+        margin-bottom: 2rem;
+        color: #000;
+    }
+
+    .features-section .card h3 {
+        margin-bottom: 0.25rem;
+        font-size: 1.25rem;
+        color: #000;
+    }
+
+    .features-section .card p {
+        font-size: 0.95rem;
+        line-height: 1.4;
+        color: #000;
+    }
+
+    .top-row {
+        display: flex;
+        gap: 1rem;
+        margin-bottom: 2rem;
+    }
+
+    .spend-analytics {
+        flex: 1;
+        background-color: #a098fc;
+    }
+
+    .right-column {
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+        flex: 1;
+    }
+
+    .customized-card {
+        background-color: #ff88a5;
+    }
+
+    .travel {
+        background-color: #ffe177;
+    }
+
+    .bottom-row {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 1rem;
+    }
+
+    .partnerships {
+        background-color: #ffb684;
+    }
+
+    .autopay {
+        background-color: #b2e8f9;
+    }
+
+    .rewards {
+        background-color: #8cd6f5;
+    }
+
+    .card {
+        border-radius: 8px;
+        padding: 1.5rem;
+        display: flex;
+        flex-direction: column;
+        gap: 0.75rem;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        color: #fff;
+    }
+
+    .card img {
+        width: 100%;
+        border-radius: 6px;
+        object-fit: cover;
+    }
+
+    @media (max-width: 768px) {
+        .top-row {
+            flex-direction: column;
+        }
+
+        .bottom-row {
+            grid-template-columns: 1fr;
+        }
+    }
+
+    .pricing-section {
+        padding: 80px 20px;
+        max-width: 1400px;
+        margin: 0 auto;
+    }
+
+    .header {
+        text-align: center;
+        margin-bottom: 40px;
+    }
+
+    .header h1 {
+        font-size: 48px;
+        margin-bottom: 16px;
+    }
+
+    .header h1 span {
+        color: #0078ff;
+    }
+
+    .header p {
+        color: #646464;
+        font-size: 18px;
+    }
+
+    .billing-toggle {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 16px;
+        margin-bottom: 40px;
+    }
+
+    .toggle-switch {
+        position: relative;
+        width: 60px;
+        height: 32px;
+        background: #e8edfb;
+        border-radius: 16px;
+        padding: 4px;
+        cursor: pointer;
+    }
+
+    .toggle-switch::before {
+        content: "";
+        position: absolute;
+        width: 24px;
+        height: 24px;
+        border-radius: 50%;
+        background: #fff;
+        left: 4px;
+        transition: 0.3s;
+    }
+
+    .plans-container {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 24px;
+        justify-items: center;
+    }
+
+    .plan-card {
+        background: #7dd6f3;
+        border-radius: 16px;
+        padding: 32px;
+        width: 100%;
+        max-width: 360px;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .plan-card.featured {
+        background: #0078ff;
+        color: white;
+        box-shadow: 0 8px 24px rgba(0, 120, 255, 0.15);
+    }
+
+    .plan-name {
+        font-size: 24px;
+        margin-bottom: 8px;
+    }
+
+    .plan-description {
+        color: inherit;
+        opacity: 0.8;
+        margin-bottom: 24px;
+        font-size: 15px;
+    }
+
+    .price {
+        font-size: 48px;
+        font-weight: bold;
+        margin-bottom: 24px;
+    }
+
+    .price span {
+        font-size: 16px;
+        opacity: 0.8;
+    }
+
+    .choose-button {
+        width: 100%;
+        padding: 16px;
+        border-radius: 8px;
+        border: 2px solid currentColor;
+        background: transparent;
+        color: inherit;
+        font-size: 16px;
+        cursor: pointer;
+        margin-bottom: 32px;
+        transition: 0.3s;
+    }
+
+    .choose-button:hover {
+        background: rgba(255, 255, 255, 0.1);
+    }
+
+    .featured .choose-button {
+        background: white;
+        color: #0078ff;
+        border-color: white;
+    }
+
+    .featured .choose-button:hover {
+        background: rgba(255, 255, 255, 0.9);
+    }
+
+    .features-list {
+        list-style: none;
+    }
+
+    .feature-item {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        margin-bottom: 16px;
+        font-size: 15px;
+    }
+
+    .checkmark {
+        width: 24px;
+        height: 24px;
+        background: rgba(255, 255, 255, 0.2);
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-shrink: 0;
+    }
+
+    .checkmark::before {
+        content: "✓";
+        color: inherit;
+    }
+
+    @media (max-width: 1200px) {
+        .plans-container {
+            gap: 20px;
+        }
+
+        .plan-card {
+            max-width: 340px;
+        }
+    }
+
+    @media (max-width: 768px) {
+        .pricing-section {
+            padding: 40px 20px;
+        }
+
+        .plans-container {
+            grid-template-columns: 1fr;
+        }
+
+        .plan-card {
+            max-width: 100%;
+        }
+
+        .header h1 {
+            font-size: 36px;
+        }
+    }
+
+    .testimonials {
+        padding: 80px 20px;
+    }
+
+    .testimonials .heading {
+        text-align: center;
+        font-size: 48px;
+        font-weight: 700;
+        color: #000;
+        margin-bottom: 60px;
+    }
+
+    .testimonials-grid {
+        max-width: 1200px;
+        margin: 0 auto;
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 30px;
+    }
+
+    .testimonial-card {
+        background: #ffffff;
+        border: 5px solid #7DD6F3;
+        /* border-radius: 8px; */
+        padding: 32px;
+        position: relative;
+    }
+
+    .quote-icon {
+        font-size: 48px;
+        color: #000;
+        font-weight: bold;
+        line-height: 1;
+        margin-bottom: 16px;
+    }
+
+    .testimonial-text {
+        color: #646464;
+        font-size: 16px;
+        line-height: 1.6;
+        margin-bottom: 32px;
+    }
+
+    .profile {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    .profile-info h3 {
+        color: #000;
+        font-size: 18px;
+        font-weight: 600;
+        margin: 0;
+    }
+
+    .profile-info p {
+        color: #646464;
+        font-size: 14px;
+        margin: 4px 0 0;
+    }
+
+    .profile-image {
+        width: 48px;
+        height: 48px;
+        border-radius: 50%;
+        object-fit: cover;
+    }
+
+    @media (max-width: 1024px) {
+        .testimonials-grid {
+            grid-template-columns: repeat(2, 1fr);
+        }
+    }
+
+    @media (max-width: 768px) {
+        .testimonials-grid {
+            grid-template-columns: 1fr;
+        }
+
+        .testimonials .heading {
+            font-size: 36px;
+        }
+    }
+
+    .faq {
+        max-width: 800px;
+        margin: 0 auto;
+    }
+
+    .section-title {
+        text-align: center;
+        font-size: 48px;
+        font-weight: 700;
+        color: #000;
+        margin-bottom: 1rem;
+    }
+
+    .faq-subtitle {
+        text-align: center;
+        color: #646464;
+        margin-bottom: 2rem;
+    }
+
+    .faq-list {
+        max-width: 768px;
+        margin: 0 auto;
+    }
+
+    .faq-item {
+        border-bottom: 1px solid #eaecf0;
+        padding: 1.5rem 0;
+    }
+
+    .faq-question {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        cursor: pointer;
+        font-weight: 500;
+    }
+
+    .faq-answer {
+        color: #646464;
+        margin-top: 1rem;
+        display: none;
+    }
+
+    .faq-question::after {
+        content: "+";
+        color: #7f56d9;
+        font-size: 1.5rem;
+        font-weight: 300;
+    }
+</style>
+
+<body>
+    <header class="main-header">
+        <div class="logo">Credpay</div>
+        <nav class="nav">
+            <ul>
+                <li><a href="./home.html">Home</a></li>
+                <li><a href="./about.html">About Us</a></li>
+                <li><a href="./offer.html">Offers</a></li>
+                <li><a href="./blog.html">Blog</a></li>
+                <li><a href="./contact.html">Contact</a></li>
+            </ul>
+        </nav>
+        <a href="./login.html" class="sign-in">Sign in</a>
+    </header>
+
+    <div class="container">
+        <section class="hero-section">
+            <div class="content">
+                <h1 class="heading">Unlock your <span>credit</span> potential</h1>
+                <p class="subheading">
+                    From exclusive benefits to credit management we get you covered with
+                    our credpay club. Maximize your wants from the membership.
+                </p>
+                <a href="#" class="cta-button">Apply for card</a>
+                <div class="payment-logos">
+                    <img src="../images/visa.png" alt="Visa logo" />
+                    <img src="../images/paypal.png" alt="PayPal logo" />
+                    <img src="../images/master.png" alt="Mastercard logo" />
+                </div>
+            </div>
+            <div class="mockup">
+                <img src="../images/hero.png" alt="Credit card and mobile app interface" />
+            </div>
+        </section>
+
+        <section class="trusted-section">
+            <h2>Trusted by 500+ companies</h2>
+            <div class="trusted-logos">
+                <img src="../images/coin.png" alt="Coinbase" />
+                <img src="../images/sp.png" alt="Spotify" />
+                <img src="../images/slack.png" alt="Slack" />
+                <img src="../images/webflow.png" alt="Webflow" />
+            </div>
+        </section>
+
+        <section class="features-section">
+            <h2>Explore features</h2>
+
+            <div class="top-row">
+                <div class="card spend-analytics">
+                    <h3>Spend Analytics</h3>
+                    <p>Track every penny you spend</p>
+                    <img src="../images/analytics.png" alt="" />
+                </div>
+                <div class="right-column">
+                    <div class="card customized-card">
+                        <h3>Customized Card</h3>
+                        <p>Design a card that matches your style</p>
+                        <img src="../images/card1.png" alt="" />
+                    </div>
+                    <div class="card travel">
+                        <h3>Travel</h3>
+                        <p>Get travel benefits on your next trip</p>
+                        <img src="../images/travel.png" alt="" />
+                    </div>
+                </div>
+            </div>
+
+            <div class="bottom-row">
+                <div class="card partnerships">
+                    <h3>Partnerships</h3>
+                    <p>Exclusive deals from trusted brands</p>
+                    <img src="../images/partner.png" alt="" />
+                </div>
+                <div class="card autopay">
+                    <h3>Autopay</h3>
+                    <p>Manage your payments in one tap</p>
+                    <img src="../images/autopay.png" alt="" />
+                </div>
+                <div class="card rewards">
+                    <h3>Rewards</h3>
+                    <p>Earn rewards, cashback, and more</p>
+                    <img src="../images/reward.png" alt="" />
+                </div>
+            </div>
+        </section>
+
+        <section class="pricing-section">
+            <div class="header">
+                <h1>Membership <span>Plans</span></h1>
+                <p>Choose a plan that fits your need</p>
+            </div>
+
+            <div class="billing-toggle">
+                <span>Pay Monthly</span>
+                <div class="toggle-switch"></div>
+                <span>Pay Yearly</span>
+            </div>
+
+            <div class="plans-container">
+                <div class="plan-card">
+                    <h2 class="plan-name">Silver</h2>
+                    <p class="plan-description">
+                        Best for starting your credit journey.
+                    </p>
+                    <div class="price">$99 <span>/ Month</span></div>
+                    <button class="choose-button">Choose Plan</button>
+                    <ul class="features-list">
+                        <li class="feature-item">
+                            <span class="checkmark"></span>
+                            2% cashback on timely bills payment
+                        </li>
+                        <li class="feature-item">
+                            <span class="checkmark"></span>
+                            Discounts at limited brands
+                        </li>
+                        <li class="feature-item">
+                            <span class="checkmark"></span>
+                            Free credit score updates
+                        </li>
+                        <li class="feature-item">
+                            <span class="checkmark"></span>
+                            Digital wallet integration
+                        </li>
+                        <li class="feature-item">
+                            <span class="checkmark"></span>
+                            Standard customer support
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="plan-card featured">
+                    <h2 class="plan-name">Gold</h2>
+                    <p class="plan-description">Best for uplifting your lifestyle.</p>
+                    <div class="price">$199 <span>/ Month</span></div>
+                    <button class="choose-button">Choose Plan</button>
+                    <ul class="features-list">
+                        <li class="feature-item">
+                            <span class="checkmark"></span>
+                            4% cashback on timely bills payment
+                        </li>
+                        <li class="feature-item">
+                            <span class="checkmark"></span>
+                            Discounts at various brands
+                        </li>
+                        <li class="feature-item">
+                            <span class="checkmark"></span>
+                            Custom credit cards
+                        </li>
+                        <li class="feature-item">
+                            <span class="checkmark"></span>
+                            Free AI system to track spending
+                        </li>
+                        <li class="feature-item">
+                            <span class="checkmark"></span>
+                            24/7 customer support
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="plan-card">
+                    <h2 class="plan-name">Platinum</h2>
+                    <p class="plan-description">
+                        Best for those looking for ultimate rewards.
+                    </p>
+                    <div class="price">$299 <span>/ Month</span></div>
+                    <button class="choose-button">Choose Plan</button>
+                    <ul class="features-list">
+                        <li class="feature-item">
+                            <span class="checkmark"></span>
+                            6% cashback on timely bills payment
+                        </li>
+                        <li class="feature-item">
+                            <span class="checkmark"></span>
+                            Discounts at all brands
+                        </li>
+                        <li class="feature-item">
+                            <span class="checkmark"></span>
+                            Additional cards for shared ones
+                        </li>
+                        <li class="feature-item">
+                            <span class="checkmark"></span>
+                            Free AI system to track spending
+                        </li>
+                        <li class="feature-item">
+                            <span class="checkmark"></span>
+                            Early access to offers and events
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="testimonials">
+            <h2 class="heading">Don't just take our words</h2>
+
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <p class="testimonial-text">
+                        Being a member of this special credit card club has really changed
+                        my life. Now I get rewards for paying my bills on time
+                        continuously. Such recognition of my good financial behavior feels
+                        very nice. If you feel responsible and love being rewarded for the
+                        same, you should definitely have this.
+                    </p>
+                    <div class="profile">
+                        <div class="profile-info">
+                            <h3>Jon Farrell</h3>
+                            <p>UI/UX Designer</p>
+                        </div>
+                        <img src="../images/review1.png" alt="" class="profile-image" />
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <p class="testimonial-text">
+                        I've never seen a club so particular. This doesn't only nag about
+                        paying on time, but even gives a feeling of being a part of
+                        something special where one's financial health is truly cared for.
+                        Catching prizes with them is effortless, their point system quite
+                        generous. It's just like praise for what I should be doing anyway.
+                    </p>
+                    <div class="profile">
+                        <div class="profile-info">
+                            <h3>Martha Chumo</h3>
+                            <p>Manager</p>
+                        </div>
+                        <img src="../images/review2.png" alt="" class="profile-image" />
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <p class="testimonial-text">
+                        It can be really fulfilling to pay all your bills! The credit card
+                        club does motivate me to keep on the financial obligations and
+                        benefits start coming within a short period. i always feel good
+                        every time i fulfill my part of the bargain, and an extra
+                        satisfaction is gained in cash backs or any other benefits. No
+                        doubt, so far, it has been the best financial decision of this
+                        year.
+                    </p>
+                    <div class="profile">
+                        <div class="profile-info">
+                            <h3>Toby Powell</h3>
+                            <p>Web developer</p>
+                        </div>
+                        <img src="../images/review3.png" alt="" class="profile-image" />
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="faq container">
+            <h2 class="section-title">Got questions?</h2>
+            <p class="faq-subtitle">Here are some FAQs</p>
+            <div class="faq-list">
+                <div class="faq-item">
+                    <div class="faq-question">What is credpay?</div>
+                    <div class="faq-answer">
+                        Credpay is a members-only credit card club that gives rewards and
+                        offers to people for their timely credit card bills payments.
+                    </div>
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">How do I become a member?</div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">
+                    How is credpay different from other platform?
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">What if I lost my credpay card?</div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">How to redeem points?</div>
+            </div>
+        </section>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-column">
+                <h2>Credpay</h2>
+                <div class="social-links">
+                    <i class="fa-brands fa-linkedin f08c"></i>
+                    <i class="fa-brands fa-square-x-twitter"></i>
+                    <i class="fa-brands fa-square-instagram"></i>
+                </div>
+                <p class="copyright">©2025 Credpay Inc.</p>
+                <p>All rights reversed</p>
+            </div>
+            <div class="footer-column">
+                <h3>Company</h3>
+                <a href="#">About</a>
+                <a href="#">Careers</a>
+                <a href="#">Blog</a>
+            </div>
+            <div class="footer-column">
+                <h3>Help</h3>
+                <a href="#">Contact</a>
+                <a href="#">Community</a>
+                <a href="#">FAQs</a>
+            </div>
+            <div class="footer-column">
+                <h3>Legal</h3>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms and Conditions</a>
+                <a href="#">Cookies Policy</a>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>

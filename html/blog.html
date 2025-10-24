@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+    <link rel="apple-touch-icon" sizes="180x180" href="../favicon_io/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="../favicon_io/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="../favicon_io/favicon-16x16.png">
+    <link rel="manifest" href="../favicon_io/">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <title>Blog</title>
+</head>
+<style>
+    body {
+        background-color: #faf9f6;
+        color: #000000;
+        line-height: 1.5;
+    }
+
+    .hero {
+        position: relative;
+        height: 400px;
+        width: 100%;
+        overflow: hidden;
+        background: linear-gradient(to right, #14b8a6, #22c55e);
+    }
+
+    .hero-image {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    .container {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 4rem 1rem;
+    }
+
+    .title {
+        text-align: center;
+        font-size: 2.5rem;
+        font-weight: bold;
+        margin-bottom: 3rem;
+        color: #000000;
+    }
+
+    .blog-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+        gap: 2rem;
+        margin-bottom: 3rem;
+    }
+
+    .blog-card {
+        background: #ffffff;
+        border-radius: 0.5rem;
+        overflow: hidden;
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        transition: transform 0.2s ease;
+    }
+
+    .card-image {
+        position: relative;
+        height: 200px;
+        overflow: hidden;
+    }
+
+    .card-image img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    .card-content {
+        padding: 1rem;
+    }
+
+    .date {
+        display: block;
+        font-size: 0.875rem;
+        color: #646464;
+        margin-bottom: 0.5rem;
+    }
+
+    .card-title {
+        font-size: 16px;
+        color: #646464;
+        margin: 0;
+    }
+
+    .pagination {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 1rem;
+        margin-top: 3rem;
+    }
+
+    .pagination-btn {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 2.5rem;
+        height: 2.5rem;
+        border: 1px solid #e5e7eb;
+        background: #ffffff;
+        border-radius: 0.375rem;
+        cursor: pointer;
+        transition: background-color 0.2s ease;
+    }
+
+    .pagination-btn:hover {
+        background-color: #f3f4f6;
+    }
+
+    .pagination-text {
+        font-size: 0.875rem;
+        color: #000000;
+    }
+
+    @media (max-width: 768px) {
+        .blog-grid {
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+        }
+
+        .title {
+            font-size: 2rem;
+        }
+
+        .hero {
+            height: 300px;
+        }
+    }
+
+    @media (max-width: 480px) {
+        .container {
+            padding: 2rem 1rem;
+        }
+
+        .blog-grid {
+            grid-template-columns: 1fr;
+        }
+
+        .title {
+            font-size: 1.75rem;
+        }
+
+        .hero {
+            height: 250px;
+        }
+    }
+</style>
+
+<body>
+    <header class="main-header">
+        <div class="logo">Credpay</div>
+        <nav class="nav">
+            <ul>
+                <li><a href="./home.html">Home</a></li>
+                <li><a href="./about.html">About Us</a></li>
+                <li><a href="./offer.html">Offers</a></li>
+                <li><a href="./blog.html">Blog</a></li>
+                <li><a href="./contact.html">Contact</a></li>
+            </ul>
+        </nav>
+        <a href="./login.html" class="sign-in">Sign in</a>
+    </header>
+
+    <header class="hero">
+        <img src="../images/blogmain.jpg" alt="Credit Card Offers" class="hero-image">
+    </header>
+
+
+    <main class="container">
+        <h1 class="title">Read our blog</h1>
+
+        <div class="blog-grid">
+
+            <article class="blog-card">
+                <div class="card-image">
+                    <img src="../images/blog1.jpg" alt="Benefits of Credit Cards">
+                </div>
+                <div class="card-content">
+                    <time class="date">Oct 18, 2024</time>
+                    <p class="card-title">Benefits of using Credit Cards</p>
+                </div>
+            </article>
+
+
+            <article class="blog-card">
+                <div class="card-image">
+                    <img src="../images/blog2.jpg" alt="Credit Card Rewards">
+                </div>
+                <div class="card-content">
+                    <time class="date">Nov 02, 2023</time>
+                    <p class="card-title">How do credit card rewards work ?</p>
+                </div>
+            </article>
+
+
+            <article class="blog-card">
+                <div class="card-image">
+                    <img src="../images/blog3.jpg" alt="Credpay Rewards">
+                </div>
+                <div class="card-content">
+                    <time class="date">Jan 20, 2021</time>
+                    <p class="card-title">Top rewards of credpay</p>
+                </div>
+            </article>
+
+
+            <article class="blog-card">
+                <div class="card-image">
+                    <img src="../images/blog4.jpg" alt="Travel Credit Card">
+                </div>
+                <div class="card-content">
+                    <time class="date">Sep 22, 2022</time>
+                    <p class="card-title">Who should get a travel credit card ?</p>
+                </div>
+            </article>
+
+
+            <article class="blog-card">
+                <div class="card-image">
+                    <img src="../images/blog5.jpg" alt="Credit Card Security">
+                </div>
+                <div class="card-content">
+                    <time class="date">Feb 08, 2023</time>
+                    <p class="card-title">How we portect you from credit card scam?</p>
+                </div>
+            </article>
+
+
+            <article class="blog-card">
+                <div class="card-image">
+                    <img src="../images/blog6.jpg" alt="Credit Card Savings">
+                </div>
+                <div class="card-content">
+                    <time class="date">Mar 15, 2024</time>
+                    <p class="card-title">9 ways to maximize savings using credit cards</p>
+                </div>
+            </article>
+
+
+            <article class="blog-card">
+                <div class="card-image">
+                    <img src="../images/blog7.jpg" alt="Credit Card Balance">
+                </div>
+                <div class="card-content">
+                    <time class="date">Dec 11, 2021</time>
+                    <p class="card-title">When to pay off your credit card balance</p>
+                </div>
+            </article>
+
+            <article class="blog-card">
+                <div class="card-image">
+                    <img src="../images/blog8.jpg" alt="Membership Upgrade">
+                </div>
+                <div class="card-content">
+                    <time class="date">Aug 05, 2023</time>
+                    <p class="card-title">4 signs its time to upgrade membership plan</p>
+                </div>
+            </article>
+
+            <article class="blog-card">
+                <div class="card-image">
+                    <img src="../images/blog9.jpg" alt="Credit Card Debt">
+                </div>
+                <div class="card-content">
+                    <time class="date">May 14, 2022</time>
+                    <p class="card-title">10 ways to avoid credit card debt</p>
+                </div>
+            </article>
+        </div>
+
+        <div class="pagination">
+            <button class="pagination-btn" aria-label="Previous page">←</button>
+            <span class="pagination-text">Page 1 of 10</span>
+            <button class="pagination-btn" aria-label="Next page">→</button>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-column">
+                <p>Credpay</p>
+                <div class="social-links">
+                    <i class="fa-brands fa-linkedin f08c"></i>
+                    <i class="fa-brands fa-square-x-twitter"></i>
+                    <i class="fa-brands fa-square-instagram"></i>
+                </div>
+                <p class="copyright">©2025 Credpay Inc.</p>
+                <p>All rights reversed</p>
+            </div>
+            <div class="footer-column">
+                <h3>Company</h3>
+                <a href="#">About</a>
+                <a href="#">Careers</a>
+                <a href="#">Blog</a>
+            </div>
+            <div class="footer-column">
+                <h3>Help</h3>
+                <a href="#">Contact</a>
+                <a href="#">Community</a>
+                <a href="#">FAQs</a>
+            </div>
+            <div class="footer-column">
+                <h3>Legal</h3>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms and Conditions</a>
+                <a href="#">Cookies Policy</a>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>

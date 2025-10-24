@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="../css/styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet" />
+    <link rel="apple-touch-icon" sizes="180x180" href="../favicon_io/apple-touch-icon.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="../favicon_io/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="../favicon_io/favicon-16x16.png" />
+    <link rel="manifest" href="../favicon_io/" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <title>Offer</title>
+</head>
+<style>
+    body {
+        background-color: #faf9f6;
+        /* padding: 2rem; */
+    }
+
+    .container {
+        max-width: 1200px;
+        margin: 0 auto;
+        text-align: center;
+    }
+
+    .header {
+        margin-bottom: 1.5rem;
+    }
+
+    .header h1 {
+        font-size: 2.5rem;
+        color: #000000;
+        margin-bottom: 1rem;
+    }
+
+    .header h1 span {
+        color: #0078ff;
+    }
+
+    .header p {
+        color: #646464;
+        font-size: 1.1rem;
+        max-width: 800px;
+        margin: 0 auto;
+        line-height: 1.5;
+    }
+
+    .cards {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 2rem;
+        margin: 3rem 0;
+    }
+
+    .card {
+        background: #ffffff;
+        border-radius: 1rem;
+        overflow: hidden;
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    .card-image {
+        width: 100%;
+        height: 200px;
+        object-fit: cover;
+    }
+
+    .card-logo {
+        width: 60px;
+        height: 60px;
+        margin-top: -30px;
+        border-radius: 12px;
+        background: white;
+        padding: 8px;
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    }
+
+    .card-content {
+        padding: 1rem 2rem 2rem;
+        text-align: left;
+    }
+
+    .card h2 {
+        margin: 0 0 10px 0;
+        color: #000000;
+        font-size: 1.5rem;
+        display: block;
+    }
+
+    .card h5 {
+        margin: 0;
+        font-size: 1.2rem;
+        color: #000000;
+    }
+
+    .valueback {
+        color: #646464;
+        margin-bottom: 10px;
+    }
+
+    .offer-button {
+        background: #0078ff;
+        color: white;
+        border: none;
+        padding: 0.75rem 2rem;
+        border-radius: 0.5rem;
+        font-size: 1rem;
+        cursor: pointer;
+        margin-bottom: 1rem;
+        display: block;
+        width: fit-content;
+    }
+
+    .validity {
+        color: #646464;
+        font-size: 0.9rem;
+        margin-bottom: 10px;
+    }
+
+    .viewmore-button {
+        display: flex;
+        justify-content: center;
+        width: 100%;
+        margin-top: 2rem;
+    }
+
+    .view-more {
+        background: #7dd6f3;
+        color: #000000;
+        border: none;
+        padding: 0.75rem 2rem;
+        border-radius: 0.5rem;
+        font-size: 1rem;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: fit-content;
+        margin: 0px 0px 64px 0px;
+    }
+</style>
+
+<body>
+    <header class="main-header">
+        <div class="logo">Credpay</div>
+        <nav class="nav">
+            <ul>
+                <li><a href="./home.html">Home</a></li>
+                <li><a href="./about.html">About Us</a></li>
+                <li><a href="./offer.html">Offers</a></li>
+                <li><a href="./blog.html">Blog</a></li>
+                <li><a href="./contact.html">Contact</a></li>
+            </ul>
+        </nav>
+        <a href="./login.html" class="sign-in">Sign in</a>
+    </header>
+
+    <div class="container">
+        <div class="header">
+            <h1>Credpay <span>Offers</span></h1>
+            <p>
+                We partner with various brands and provide you many offers and
+                discount according to your payment history.
+            </p>
+        </div>
+
+        <div class="cards">
+            <div class="card">
+                <img src="../images/bhat.png" alt="shopping cart" class="card-image" />
+                <div class="card-content">
+                    <img src="../images/bhatbhateni.png" alt="BhatBhateni logo" class="card-logo" />
+                    <h5>BhatBhateni</h5>
+                    <p class="valueback">Get flat 2% valueback</p>
+                    <button class="offer-button">Offer Details</button>
+                    <p class="validity">Valid till Dec 31 2025</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="../images/food.png" alt="momo" class="card-image" />
+                <div class="card-content">
+                    <img src="../images/foodmandu.png" alt="Foodmandu logo" class="card-logo" />
+                    <h5>Foodmandu</h5>
+                    <p class="valueback">Get flat 3% valueback</p>
+                    <button class="offer-button">Offer Details</button>
+                    <p class="validity">Valid till Dec 31 2025</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="../images/bike.png" alt="ride" class="card-image" />
+                <div class="card-content">
+                    <img src="../images/tootle.png" alt="Tootle logo" class="card-logo" />
+                    <h5>Tootle</h5>
+                    <p class="valueback">Get flat 4% valueback</p>
+                    <button class="offer-button">Offer Details</button>
+                    <p class="validity">Valid till Dec 31 2025</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="../images/movie.png" alt="movie" class="card-image" />
+                <div class="card-content">
+                    <img src="../images/qfx.png" alt="fx logo" class="card-logo" />
+                    <h5>Qfx Cinemas</h5>
+                    <p class="valueback">Get flat 5% valueback</p>
+                    <button class="offer-button">Offer Details</button>
+                    <p class="validity">Valid till Dec 31 2025</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="../images/cloth.png" alt="cloth" class="card-image" />
+                <div class="card-content">
+                    <img src="../images/huba.png" alt="huba logo" class="card-logo" />
+                    <h5>Huba</h5>
+                    <p class="valueback">Get flat 2% valueback</p>
+                    <button class="offer-button">Offer Details</button>
+                    <p class="validity">Valid till Dec 31 2025</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="../images/shoes.png" alt="shoe" class="card-image" />
+                <div class="card-content">
+                    <img src="../images/caliber.png" alt="caliber logo" class="card-logo" />
+                    <h5>Caliber Shoes</h5>
+                    <p class="valueback">Get flat 5% valueback</p>
+                    <button class="offer-button">Offer Details</button>
+                    <p class="validity">Valid till Dec 31 2025</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="../images/daraz.png" alt="daraz" class="card-image" />
+                <div class="card-content">
+                    <img src="../images/Darazlogo.png" alt="daraz logo" class="card-logo" />
+                    <h5>Daraz</h5>
+                    <p class="valueback">Get flat 4% valueback</p>
+                    <button class="offer-button">Offer Details</button>
+                    <p class="validity">Valid till Dec 31 2025</p>
+                </div>
+            </div>
+            <div class="card">
+                <img src="../images/pustakari.png" alt="put" class="card-image" />
+                <div class="card-content">
+                    <img src="../images/makkuse.png" alt="makkuse logo" class="card-logo" />
+                    <h5>Makkuse</h5>
+                    <p class="valueback">Get flat 2% valueback</p>
+                    <button class="offer-button">Offer Details</button>
+                    <p class="validity">Valid till Dec 31 2025</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="../images/java.png" alt="java" class="card-image" />
+                <div class="card-content">
+                    <img src="../images/himjava.png" alt="java logo" class="card-logo" />
+                    <h5>Himalayan Java</h5>
+                    <p class="valueback">Get flat 6% valueback</p>
+                    <button class="offer-button">Offer Details</button>
+                    <p class="validity">Valid till Dec 31 2025</p>
+                </div>
+            </div>
+        </div>
+        <div class="viewmore-button">
+            <button class="view-more">View More</button>
+        </div>
+    </div>
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-column">
+                <h2>Credpay</h2>
+                <div class="social-links">
+                    <i class="fa-brands fa-linkedin f08c"></i>
+                    <i class="fa-brands fa-square-x-twitter"></i>
+                    <i class="fa-brands fa-square-instagram"></i>
+                </div>
+                <p class="copyright">©2025 Credpay Inc.</p>
+                <p>All rights reversed</p>
+            </div>
+            <div class="footer-column">
+                <h3>Company</h3>
+                <a href="#">About</a>
+                <a href="#">Careers</a>
+                <a href="#">Blog</a>
+            </div>
+            <div class="footer-column">
+                <h3>Help</h3>
+                <a href="#">Contact</a>
+                <a href="#">Community</a>
+                <a href="#">FAQs</a>
+            </div>
+            <div class="footer-column">
+                <h3>Legal</h3>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms and Conditions</a>
+                <a href="#">Cookies Policy</a>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>

@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+    <link rel="apple-touch-icon" sizes="180x180" href="../favicon_io/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="../favicon_io/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="../favicon_io/favicon-16x16.png">
+    <link rel="manifest" href="../favicon_io/">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <title>Login</title>
+</head>
+<style>
+    body {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+        background-color: #FAF9F6;
+    }
+
+    .login {
+        background-color: #7DD6F3;
+        padding: 2rem;
+        border-radius: 1rem;
+        width: 100%;
+        max-width: 400px;
+    }
+
+    h1 {
+        text-align: center;
+        margin-bottom: 1.5rem;
+        font-size: 1.8rem;
+    }
+
+    .form-group {
+        margin-bottom: 1rem;
+    }
+
+    label {
+        display: block;
+        margin-bottom: 0.5rem;
+        color: #000;
+        font-size: 0.9rem;
+    }
+
+    input[type="email"],
+    input[type="password"] {
+        width: 100%;
+        border: none;
+        border-radius: 5px;
+        font-size: 1rem;
+        height: 40px;
+    }
+
+    .remember-forgot {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin: 1rem 0;
+        font-size: 0.85rem;
+    }
+
+    .remember-me {
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+    }
+
+    .forgot-password {
+        color: #000000;
+        text-decoration: none;
+
+    }
+
+    .sign-in {
+        width: 100%;
+        padding: 0.75rem;
+        background-color: #0078FF;
+        color: white;
+        border: none;
+        border-radius: 0.5rem;
+        font-size: 1rem;
+        cursor: pointer;
+        margin-bottom: 1rem;
+    }
+
+    .create-account {
+        text-align: center;
+        font-size: 0.9rem;
+        margin-bottom: 1rem;
+    }
+
+    .create-account a {
+        color: #000;
+        text-decoration: none;
+    }
+
+    .divider {
+        text-align: center;
+        margin: 1rem 0;
+        color: #000000;
+    }
+
+    .google-btn {
+        width: 100%;
+        padding: 0.75rem;
+        background-color: #2D3748;
+        color: white;
+        border: none;
+        border-radius: 0.5rem;
+        font-size: 1rem;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 0.5rem;
+    }
+
+    .google-icon {
+        width: 20px;
+        height: 20px;
+    }
+</style>
+
+<body>
+    <div class="login">
+        <h1>Welcome back !</h1>
+        <form>
+            <div class="form1">
+                <label for="email">Email address</label>
+                <input type="email" id="email" required>
+            </div>
+            <div class="form2">
+                <label for="password">Password</label>
+                <input type="password" id="password" required>
+            </div>
+            <div class="remember-forgot">
+                <div class="remember-me">
+                    <input type="checkbox" id="remember">
+                    <label for="remember">Remember me</label>
+                </div>
+                <a href="#" class="forgot-password">Forgot password?</a>
+            </div>
+            <button type="submit" class="sign-in">Sign in</button>
+            <div class="create-account">
+                Don't have an account? <a href="#">Create free account</a>
+            </div>
+            <div class="divider">OR</div>
+            <button type="button" class="google-btn">
+                <i class="fa-brands fa-google"></i>
+
+                Sign in with Google
+            </button>
+        </form>
+    </div>
+</body>
+
+</html>

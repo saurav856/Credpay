@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+    <link rel="apple-touch-icon" sizes="180x180" href="../favicon_io/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="../favicon_io/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="../favicon_io/favicon-16x16.png">
+    <link rel="manifest" href="../favicon_io/">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <title>About Us</title>
+</head>
+<style>
+    .container {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 20px;
+    }
+
+
+    .hero {
+        padding: 80px 0;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 40px;
+        /* margin: 100px; */
+    }
+
+    .hero-content {
+        flex: 1;
+    }
+
+    .hero-title {
+        font-size: 48px;
+        margin-bottom: 24px;
+        font-weight: 700;
+    }
+
+    .hero-title span {
+        color: #0066FF;
+    }
+
+    .hero-text {
+        color: #646464;
+        font-size: 18px;
+        line-height: 1.6;
+        max-width: 600px;
+    }
+
+    .hero-image {
+        flex: 1;
+        text-align: right;
+    }
+
+    .hero-image img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    .text-center {
+        text-align: center;
+    }
+
+    .team-section h1 {
+        font-size: 48px;
+        margin-bottom: 12px;
+    }
+
+    .subtitle {
+        color: #646464;
+        font-size: 18px;
+        margin-bottom: 60px;
+    }
+
+    .team-members {
+        display: flex;
+        justify-content: center;
+        gap: 80px;
+        margin-bottom: 100px;
+    }
+
+    .team-member {
+        position: relative;
+        text-align: center;
+    }
+
+    .team-member img {
+        width: 280px;
+        height: 280px;
+        border-radius: 50%;
+        object-fit: cover;
+    }
+
+    .member-info {
+        position: absolute;
+        top: -60px;
+        left: 50%;
+        transform: translateX(-50%);
+        background: white;
+        padding: 12px 24px;
+        border-radius: 16px;
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+        white-space: nowrap;
+    }
+
+    .member-info h3 {
+        font-size: 18px;
+        margin-bottom: 4px;
+    }
+
+    .member-info p {
+        color: #646464;
+        font-size: 14px;
+    }
+
+    .investors h2 {
+        font-size: 48px;
+        margin-bottom: 12px;
+    }
+
+    .investor-logos {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 60px;
+        margin-top: 64px;
+        margin-bottom: 64px;
+    }
+
+    .investor-logos img {
+        max-height: 60px;
+        object-fit: contain;
+    }
+
+
+    @media (max-width: 400px) {
+        .hero {
+            flex-direction: column;
+            text-align: center;
+        }
+
+        .hero-text {
+            margin: 0 auto;
+        }
+
+        .team-members {
+            gap: 60px;
+        }
+
+        .investor-logos {
+            gap: 40px;
+        }
+    }
+</style>
+
+<body>
+    <header class="main-header">
+        <div class="logo">Credpay</div>
+        <nav class="nav">
+            <ul>
+                <li><a href="./home.html">Home</a></li>
+                <li><a href="./about.html">About Us</a></li>
+                <li><a href="./offer.html">Offers</a></li>
+                <li><a href="./blog.html">Blog</a></li>
+                <li><a href="./contact.html">Contact</a></li>
+            </ul>
+        </nav>
+        <a href="./login.html" class="sign-in">Sign in</a>
+    </header>
+
+    <div class="container">
+        <section class="hero">
+            <div class="hero-content">
+                <h1 class="hero-title">About <span>Credpay</span></h1>
+                <p class="hero-text">
+                    Credpay is a members only credit card club that gives rewards and offers to people for their timely
+                    credit card bills payments. Individuals with high credit score are eligible to join our club. We
+                    track your spending and help you to manage your finance with our AI backed system and provide
+                    various offers and rewards.
+                </p>
+            </div>
+            <div class="hero-image">
+                <img src="../images/credpay1.png" alt="Credpay mobile app interface">
+            </div>
+        </section>
+
+        <section class="team-section text-center">
+            <h1>Meet our team</h1>
+            <p class="subtitle">Minds behind the comapny</p>
+
+            <div class="team-members">
+                <div class="team-member">
+                    <div class="member-info">
+                        <h3>Emma Rhye</h3>
+                        <p>CFO</p>
+                    </div>
+                    <img src="../images/team1.png" alt="Emma Rhye">
+                </div>
+
+                <div class="team-member">
+                    <div class="member-info">
+                        <h3>Jack Wilson</h3>
+                        <p>Co-Founder, CEO</p>
+                    </div>
+                    <img src="../images/team2.png" alt="Jack Wilson">
+                </div>
+
+                <div class="team-member">
+                    <div class="member-info">
+                        <h3>Alex Baker</h3>
+                        <p>CTO</p>
+                    </div>
+                    <img src="../images/team3.png" alt="Alex Baker">
+                </div>
+            </div>
+        </section>
+
+
+        <section class="investors text-center">
+            <h2>Investors</h2>
+            <p class="subtitle">We are backed by prominent venture capital firms that share the same interest and
+                passion.</p>
+
+            <div class="investor-logos">
+                <img src="..//images/yc.jpg" alt="Y Combinator">
+                <img src="../images/seq.jpg" alt="Sequoia">
+                <img src="../images/blume.jpg" alt="Blume">
+            </div>
+        </section>
+
+    </div>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-column">
+                <h2>Credpay</h2>
+                <div class="social-links">
+                    <i class="fa-brands fa-linkedin f08c"></i>
+                    <i class="fa-brands fa-square-x-twitter"></i>
+                    <i class="fa-brands fa-square-instagram"></i>
+                </div>
+                <p class="copyright">©2025 Credpay Inc.</p>
+                <p>All rights reversed</p>
+            </div>
+            <div class="footer-column">
+                <h3>Company</h3>
+                <a href="#">About</a>
+                <a href="#">Careers</a>
+                <a href="#">Blog</a>
+            </div>
+            <div class="footer-column">
+                <h3>Help</h3>
+                <a href="#">Contact</a>
+                <a href="#">Community</a>
+                <a href="#">FAQs</a>
+            </div>
+            <div class="footer-column">
+                <h3>Legal</h3>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms and Conditions</a>
+                <a href="#">Cookies Policy</a>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
